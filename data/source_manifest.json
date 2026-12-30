@@ -1,0 +1,19 @@
+{
+  "source": "ULB/Worldline Credit Card Fraud Detection",
+  "dataset_ref": "mlg-ulb/creditcardfraud",
+  "source_version": 3,
+  "source_page": "https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud",
+  "download": "https://www.kaggle.com/api/v1/datasets/download/mlg-ulb/creditcardfraud",
+  "source_archive_bytes": 69155672,
+  "archive_sha256": "a0360ce715992212e9ac72d8ccdca97f4be87dc1fdf2bed011358f7ab409a28a",
+  "member": "creditcard.csv",
+  "csv_bytes": 150828752,
+  "csv_sha256": "76274b691b16a6c49d3f159c883398e03ccd6d1ee12d9d8ee38f4b4b98551a89",
+  "csv_md5": "e90efcb83d69faf99fcab8b0255024de",
+  "public_checksum_crosscheck": "https://zenodo.org/records/7395559",
+  "license": "Database: Open Database, Contents: Database Contents; ODbL 1.0 and DBCL 1.0",
+  "original_rows": 284807,
+  "original_fraud": 492,
+  "clean_rows": 283726,
+  "clean_fraud": 473
+}
