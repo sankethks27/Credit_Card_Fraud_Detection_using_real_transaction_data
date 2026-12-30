@@ -1,5 +1,11 @@
 # Phase 21 · Project 16 — Credit Card Fraud Detection
 
+## Project Results
+
+### Customer Segmentation Dashboard
+
+![credit card fraud detection](reports/customer_segmentation_overview.png)
+
 End-to-end advanced data science portfolio project. Use **real anonymized ULB/Worldline credit card transactions** with Python, Pandas, classification and imbalanced machine learning. Historical educational experiment only.
 
 ## Quick start — Windows PowerShell
