@@ -61,3 +61,28 @@ Balanced histogram gradient boosting selected (validation AP .772837; balanced l
 - data dictionary, methodology, model card and portfolio learning guide; requirements and configuration; file integrity manifest SHA-256.
 
 Historical dataset is not representative of current fraud patterns. Labels and PCA creation timing are unknown. No card independence, true online latency, representative external evaluation, verified loss costs or decision governance. Keep original data attribution and share-alike obligations. Do not use to authorize or block actual payments.
+
+
+## Public Fraud Analytics Dashboard
+
+🚀 Launch the public metrics dashboard:
+
+https://sanketh-credit-card-fraud-detection.streamlit.app/
+
+### Dashboard Features
+
+- Historical model performance
+- Precision, Recall, F1 and ROC-AUC
+- Confusion matrix visualization
+- Validation vs independent test comparison
+- Model card and limitations
+- Aggregate metrics CSV download
+
+### Deployment Architecture
+
+This is a metrics-only public application.
+
+No trained model, original transaction dataset,
+or transaction prediction functionality is hosted.
+
+Built with Python and Streamlit.
