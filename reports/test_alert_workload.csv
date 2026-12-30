@@ -1,0 +1,4 @@
+evaluation,alerts,fraud_alerts,legitimate_alerts,missed_frauds,amount_of_alerted_frauds,amount_of_missed_frauds,amount_of_legitimate_alerts
+Validation-selected cutoff,66,54,12,20,4801.56,2926.11,26762.27
+Default cutoff,150,60,90,14,5111.99,2615.68,39786.13
+Majority baseline,0,0,0,74,0,7727.67,0

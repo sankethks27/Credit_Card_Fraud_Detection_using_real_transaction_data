@@ -1,0 +1,5 @@
+{
+ "seed": 42, "train_fraction": 0.60, "validation_end_fraction": 0.80, "negative_to_positive_ratio": 20,
+ "selection_metric": "average_precision", "threshold_metric": "f2", "bootstrap_reps": 300,
+ "usage": "Offline educational historical benchmark only. Not approved for payment blocking, customer profiling or production deployment."
+}

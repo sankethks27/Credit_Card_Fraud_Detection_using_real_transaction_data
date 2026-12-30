@@ -1,0 +1,9 @@
+metric,observed,lower_95,upper_95,valid_reps,requested_reps,method
+average_precision,0.792874285309599,0.711928469088246,0.867869372293015,300,300,Conditional row-bootstrap percentile; transaction independence unverified
+roc_auc,0.980973134166069,0.965789781521638,0.991338903573388,300,300,Conditional row-bootstrap percentile; transaction independence unverified
+precision,0.818181818181818,0.722628205128205,0.908426573426573,300,300,Conditional row-bootstrap percentile; transaction independence unverified
+recall,0.72972972972973,0.636363636363636,0.823078747628083,300,300,Conditional row-bootstrap percentile; transaction independence unverified
+f1,0.771428571428571,0.692217970417249,0.839979222187091,300,300,Conditional row-bootstrap percentile; transaction independence unverified
+f2,0.74585635359116,0.657534246575342,0.828360037784273,300,300,Conditional row-bootstrap percentile; transaction independence unverified
+balanced_accuracy,0.864758992476384,0.818087643469269,0.911405071755514,300,300,Conditional row-bootstrap percentile; transaction independence unverified
+brier,0.00153399114495215,0.0013216173834734,0.0017618699164397,300,300,Conditional row-bootstrap percentile; transaction independence unverified

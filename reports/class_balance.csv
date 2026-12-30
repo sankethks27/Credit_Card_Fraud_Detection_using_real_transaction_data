@@ -1,0 +1,4 @@
+stage,rows,fraud,legitimate
+Source,284807,492,284315
+Exact repeated rows removed,1081,19,1062
+Cleaned,283726,473,283253

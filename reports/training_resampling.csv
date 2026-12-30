@@ -1,0 +1,3 @@
+training_design,rows,fraud,legitimate,fraud_rate
+all,170235,342,169893,0.00200898757599789
+undersampled,7182,342,6840,0.0476190476190476

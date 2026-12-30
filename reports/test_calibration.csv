@@ -1,0 +1,12 @@
+bin,n,frauds,mean_score,observed_fraud_rate,model
+"(-0.001, 0.1]",56234,9,0.00316933109536061,0.000160045524060177,Balanced histogram gradient boosting
+"(0.1, 0.2]",195,1,0.139084653260553,0.00512820512820513,Balanced histogram gradient boosting
+"(0.2, 0.3]",84,2,0.242318074499443,0.0238095238095238,Balanced histogram gradient boosting
+"(0.3, 0.4]",48,2,0.335506696764705,0.0416666666666667,Balanced histogram gradient boosting
+"(0.4, 0.5]",35,0,0.442338762355522,0,Balanced histogram gradient boosting
+"(0.5, 0.6]",22,1,0.544509721392316,0.0454545454545455,Balanced histogram gradient boosting
+"(0.6, 0.7]",20,0,0.63602674235285,0,Balanced histogram gradient boosting
+"(0.7, 0.8]",20,1,0.763789101144801,0.05,Balanced histogram gradient boosting
+"(0.8, 0.9]",16,4,0.840472495611726,0.25,Balanced histogram gradient boosting
+"(0.9, 1.0]",72,54,0.987787181358706,0.75,Balanced histogram gradient boosting
+"(-0.001, 0.1]",56746,74,0.00200898757599789,0.00130405667359814,Prior / majority baseline
