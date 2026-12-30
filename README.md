@@ -4,7 +4,7 @@
 
 ### Customer Segmentation Dashboard
 
-![credit card fraud detection](reports/customer_segmentation_overview.png)
+![credit card fraud detection](reports/figures/12_credit_card_fraud_overview.png)
 
 End-to-end advanced data science portfolio project. Use **real anonymized ULB/Worldline credit card transactions** with Python, Pandas, classification and imbalanced machine learning. Historical educational experiment only.
 
